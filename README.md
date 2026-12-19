@@ -66,6 +66,7 @@ All contributions are welcome, please carefully review the [contributing guideli
 - [TerraSigma](https://github.com/Khadinxc/TerraSigma) - A repository of all SIGMA rules converted to Microsoft Sentinel Terraform Scheduled analytic resources. The repository runs on a weekly schedule to update the repository and align with the up to date version of the SIGMA rules repository. Proper entity mapping is completed for the rules to ensure the repo is plug-and-play.
 - [Clankerusecase](https://clankerusecase.com) - Threat-led library of 7,800+ MITRE ATT&CK-mapped detections in Defender/Sentinel KQL, Sigma, Splunk SPL, Datadog, Falcon LogScale, and AWS CloudWatch, generated from public threat-intel reporting and schema-validated before publish.
 - [Detections Digest | Sergey Polzunov](https://detections-digest.rulecheck.io) - A newsletter that features updates from many popular detection content sources listed here. 
+- [CVE detection rules | Ahmed Memon](https://ahmedmemon.io/detection/) - Snort, Suricata, Sigma, and auditd rules for CVE-2021-41773, Dirty Wrap, iis2bleed, and NemesIIS, with false-positive notes and test status.
 
 ## Logging, Monitoring & Data Sources
 
