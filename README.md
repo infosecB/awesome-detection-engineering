@@ -66,6 +66,7 @@ All contributions are welcome, please carefully review the [contributing guideli
 - [TerraSigma](https://github.com/Khadinxc/TerraSigma) - A repository of all SIGMA rules converted to Microsoft Sentinel Terraform Scheduled analytic resources. The repository runs on a weekly schedule to update the repository and align with the up to date version of the SIGMA rules repository. Proper entity mapping is completed for the rules to ensure the repo is plug-and-play.
 - [Clankerusecase](https://clankerusecase.com) - Threat-led library of 7,800+ MITRE ATT&CK-mapped detections in Defender/Sentinel KQL, Sigma, Splunk SPL, Datadog, Falcon LogScale, and AWS CloudWatch, generated from public threat-intel reporting and schema-validated before publish.
 - [Detections Digest | Sergey Polzunov](https://detections-digest.rulecheck.io) - A newsletter that features updates from many popular detection content sources listed here. 
+- [CVE detection rules | Ahmed Memon](https://ahmedmemon.io/detection/) - Snort, Suricata, Sigma, and auditd rules for CVE-2021-41773, Dirty Wrap, iis2bleed, and NemesIIS, with false-positive notes and test status.
 
 ## Logging, Monitoring & Data Sources
 
@@ -103,3 +104,6 @@ All contributions are welcome, please carefully review the [contributing guideli
 - [How Google Does It: Making threat detection high-quality, scalable, and modern | Anton Chuvakin, Tim Nguyen](https://cloud.google.com/transform/how-google-does-it-modernizing-threat-detection) - The team at Google highlights 5 key principles for building a high quality, scalable and modern threat detection program.
 - [SOCLabs](https://www.soc-labs.top/) - A lab for blue teamers and detection engineers, with real threat data and support for popular SIEM query languages, enabling hands-on learning and practice in detection rule writing and threat hunting.
 - [Security Monitoring Labs | cybersecurity101.net](https://cybersecurity101.net/labs/security-monitoring/) - 48 free, step-by-step labs that build a small Wazuh monitoring stack on your own VMs, connect Linux and Windows (Sysmon) log sources, then write and tune detection rules, test them with simulated events, triage alerts and report on coverage. No account or hosted platform.
+- [NemesIIS Autohunt worm detection writeup | Ahmed Memon](https://ahmedmemon.io/posts/nemesiis-autohunt-worm/) - Analysis of the NemesIIS Autohunt IIS worm with Sigma and KQL rules for its process names, account, and DNS activity.
+- [eBPF getdents64 process hider | Ahmed Memon](https://ahmedmemon.io/posts/ebpf-process-hider-getdents64/) - A 60-line eBPF hook that hides a process from ps and pgrep, with bpftool and boot-inventory checks for detecting it.
+- [eBPF execve sensor blind spots | Ahmed Memon](https://ahmedmemon.io/posts/hands-on-ebpf-for-security-execve-sensor/) - A minimal CO-RE libbpf execve sensor, the execveat and argv blind spots it has, and an eBPF detection checklist.
