@@ -86,6 +86,7 @@ All contributions are welcome, please carefully review the [contributing guideli
 - [Rustinel | Karib0u](https://github.com/Karib0u/rustinel) - Open-source endpoint detection engine for Windows and Linux that collects ETW/eBPF telemetry and evaluates Sigma, YARA, and IOC detections.
 - [SOCTalk](https://github.com/soctalk/soctalk) - Open source, LLM driven SOC automation platform for MSPs and MSSPs built on Wazuh. Triages, investigates, and escalates alerts through a two tier AI pipeline with human in the loop review, multi tenant isolation, and a no code triage policy editor backed by deterministic execution. Apache 2.0.
 - [Krawl | BlessedRebuS](https://github.com/BlessedRebuS/Krawl) - Web honeypot that matches requests against YARA rules and classifies each source IP, with attacker lists exported in raw or iptables format.
+- [SIEM in a Box (SIB) | Matija Zezelj](https://github.com/matijazezelj/sib) - Docker Compose stack for Linux that runs Falco with 76 rules tagged by MITRE ATT&CK tactic, stores the alerts in VictoriaLogs or Loki, and counts them per tactic in Grafana.
 
 ## General Resources
  
